@@ -73,7 +73,7 @@ def solve(test):
 def solve2(test):
     lab = TeleporterLab(test)
     lab.process_all_rows()
-    return lab.get_row_paths(3)
+    return lab.get_row_paths()
 
 
 ## Testing
