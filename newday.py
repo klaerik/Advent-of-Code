@@ -1,7 +1,7 @@
 from pathlib import Path
 
 # Determine current year
-year = 2025
+year = 2026
 root = Path(f"y{year}")
 
 # Get next day
